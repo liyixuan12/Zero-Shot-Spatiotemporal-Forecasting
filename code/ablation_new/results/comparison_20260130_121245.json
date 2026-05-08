@@ -1,0 +1,1326 @@
+{
+  "65_3_filtered.json": {
+    "0": {
+      "description": "Temporal Baseline (time only, no spatial, no Time2Vec)",
+      "phase": "Incremental",
+      "config": {
+        "description": "Temporal Baseline (time only, no spatial, no Time2Vec)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": false,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 55.52,
+        "accuracy_std": 0.0,
+        "precision": 55.87,
+        "precision_std": 0.0,
+        "recall": 60.78,
+        "recall_std": 0.0,
+        "f1_score": 58.22,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 44998,
+        "predicted_negative": 36122,
+        "true_positive": 25140,
+        "true_negative": 19900,
+        "false_positive": 19858,
+        "false_negative": 16222
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 55.52,
+          "precision": 55.87,
+          "recall": 60.78,
+          "f1_score": 58.22,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 44998,
+          "predicted_negative": 36122,
+          "true_positive": 25140,
+          "true_negative": 19900,
+          "false_positive": 19858,
+          "false_negative": 16222
+        }
+      }
+    },
+    "1": {
+      "description": "+ Distance (add distance to home)",
+      "phase": "Incremental",
+      "config": {
+        "description": "+ Distance (add distance to home)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 78.03,
+        "accuracy_std": 0.0,
+        "precision": 76.85,
+        "precision_std": 0.0,
+        "recall": 81.46,
+        "recall_std": 0.0,
+        "f1_score": 79.09,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 43845,
+        "predicted_negative": 37275,
+        "true_positive": 33694,
+        "true_negative": 29607,
+        "false_positive": 10151,
+        "false_negative": 7668
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 78.03,
+          "precision": 76.85,
+          "recall": 81.46,
+          "f1_score": 79.09,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 43845,
+          "predicted_negative": 37275,
+          "true_positive": 33694,
+          "true_negative": 29607,
+          "false_positive": 10151,
+          "false_negative": 7668
+        }
+      }
+    },
+    "2": {
+      "description": "+ GPS (add longitude/latitude)",
+      "phase": "Incremental",
+      "config": {
+        "description": "+ GPS (add longitude/latitude)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 79.41,
+        "accuracy_std": 0.0,
+        "precision": 77.76,
+        "precision_std": 0.0,
+        "recall": 83.51,
+        "recall_std": 0.0,
+        "f1_score": 80.53,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 44421,
+        "predicted_negative": 36699,
+        "true_positive": 34541,
+        "true_negative": 29878,
+        "false_positive": 9880,
+        "false_negative": 6821
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 79.41,
+          "precision": 77.76,
+          "recall": 83.51,
+          "f1_score": 80.53,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 44421,
+          "predicted_negative": 36699,
+          "true_positive": 34541,
+          "true_negative": 29878,
+          "false_positive": 9880,
+          "false_negative": 6821
+        }
+      }
+    },
+    "3": {
+      "description": "+ Time2Vec = Full Model (complete config)",
+      "phase": "Incremental",
+      "config": {
+        "description": "+ Time2Vec = Full Model (complete config)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 80.22,
+        "accuracy_std": 0.0,
+        "precision": 78.57,
+        "precision_std": 0.0,
+        "recall": 84.15,
+        "recall_std": 0.0,
+        "f1_score": 81.26,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 44299,
+        "predicted_negative": 36821,
+        "true_positive": 34806,
+        "true_negative": 30265,
+        "false_positive": 9493,
+        "false_negative": 6556
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 80.22,
+          "precision": 78.57,
+          "recall": 84.15,
+          "f1_score": 81.26,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 44299,
+          "predicted_negative": 36821,
+          "true_positive": 34806,
+          "true_negative": 30265,
+          "false_positive": 9493,
+          "false_negative": 6556
+        }
+      }
+    },
+    "4": {
+      "description": "Full − Spatial (temporal only, full pipeline)",
+      "phase": "GroupAblation",
+      "config": {
+        "description": "Full − Spatial (temporal only, full pipeline)",
+        "phase": "GroupAblation",
+        "ablation_from": 3,
+        "removed_feature": "spatial_group",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": false,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 54.48,
+        "accuracy_std": 0.0,
+        "precision": 55.09,
+        "precision_std": 0.0,
+        "recall": 58.04,
+        "recall_std": 0.0,
+        "f1_score": 56.53,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 43576,
+        "predicted_negative": 37544,
+        "true_positive": 24008,
+        "true_negative": 20190,
+        "false_positive": 19568,
+        "false_negative": 17354
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 54.48,
+          "precision": 55.09,
+          "recall": 58.04,
+          "f1_score": 56.53,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 43576,
+          "predicted_negative": 37544,
+          "true_positive": 24008,
+          "true_negative": 20190,
+          "false_positive": 19568,
+          "false_negative": 17354
+        }
+      }
+    },
+    "5": {
+      "description": "Full − Temporal (spatial only: distance + GPS)",
+      "phase": "GroupAblation",
+      "config": {
+        "description": "Full − Temporal (spatial only: distance + GPS)",
+        "phase": "GroupAblation",
+        "ablation_from": 3,
+        "removed_feature": "temporal_group",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": false,
+          "use_momentum": false,
+          "use_is_holiday": false,
+          "use_weak_day": false,
+          "use_timeslot": false
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 78.69,
+        "accuracy_std": 0.0,
+        "precision": 77.13,
+        "precision_std": 0.0,
+        "recall": 82.73,
+        "recall_std": 0.0,
+        "f1_score": 79.83,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 44364,
+        "predicted_negative": 36756,
+        "true_positive": 34219,
+        "true_negative": 29613,
+        "false_positive": 10145,
+        "false_negative": 7143
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 78.69,
+          "precision": 77.13,
+          "recall": 82.73,
+          "f1_score": 79.83,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 44364,
+          "predicted_negative": 36756,
+          "true_positive": 34219,
+          "true_negative": 29613,
+          "false_positive": 10145,
+          "false_negative": 7143
+        }
+      }
+    },
+    "6": {
+      "description": "Full − Distance (ablation: remove distance only)",
+      "phase": "SingleAblation",
+      "config": {
+        "description": "Full − Distance (ablation: remove distance only)",
+        "phase": "SingleAblation",
+        "ablation_from": 3,
+        "removed_feature": "distance",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": false,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 78.47,
+        "accuracy_std": 0.0,
+        "precision": 78.59,
+        "precision_std": 0.0,
+        "recall": 79.4,
+        "recall_std": 0.0,
+        "f1_score": 78.99,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 41788,
+        "predicted_negative": 39332,
+        "true_positive": 32842,
+        "true_negative": 30812,
+        "false_positive": 8946,
+        "false_negative": 8520
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 78.47,
+          "precision": 78.59,
+          "recall": 79.4,
+          "f1_score": 78.99,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 41788,
+          "predicted_negative": 39332,
+          "true_positive": 32842,
+          "true_negative": 30812,
+          "false_positive": 8946,
+          "false_negative": 8520
+        }
+      }
+    },
+    "7": {
+      "description": "Full − GPS (ablation: remove lon/lat only)",
+      "phase": "SingleAblation",
+      "config": {
+        "description": "Full − GPS (ablation: remove lon/lat only)",
+        "phase": "SingleAblation",
+        "ablation_from": 3,
+        "removed_feature": "GPS",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 77.47,
+        "accuracy_std": 0.0,
+        "precision": 75.87,
+        "precision_std": 0.0,
+        "recall": 81.84,
+        "recall_std": 0.0,
+        "f1_score": 78.74,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 44614,
+        "predicted_negative": 36506,
+        "true_positive": 33849,
+        "true_negative": 28993,
+        "false_positive": 10765,
+        "false_negative": 7513
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 77.47,
+          "precision": 75.87,
+          "recall": 81.84,
+          "f1_score": 78.74,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 44614,
+          "predicted_negative": 36506,
+          "true_positive": 33849,
+          "true_negative": 28993,
+          "false_positive": 10765,
+          "false_negative": 7513
+        }
+      }
+    },
+    "8": {
+      "description": "Full + Momentum (PR trade-off: Recall↑ Precision↓)",
+      "phase": "Momentum",
+      "config": {
+        "description": "Full + Momentum (PR trade-off: Recall↑ Precision↓)",
+        "phase": "Momentum",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": true,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 78.91,
+        "accuracy_std": 0.0,
+        "precision": 77.72,
+        "precision_std": 0.0,
+        "recall": 82.2,
+        "recall_std": 0.0,
+        "f1_score": 79.9,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 43746,
+        "predicted_negative": 37374,
+        "true_positive": 33999,
+        "true_negative": 30011,
+        "false_positive": 9747,
+        "false_negative": 7363
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 78.91,
+          "precision": 77.72,
+          "recall": 82.2,
+          "f1_score": 79.9,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 43746,
+          "predicted_negative": 37374,
+          "true_positive": 33999,
+          "true_negative": 30011,
+          "false_positive": 9747,
+          "false_negative": 7363
+        }
+      }
+    },
+    "9": {
+      "description": "Full + Momentum − GPS (optional: momentum vs weak spatial)",
+      "phase": "Momentum",
+      "config": {
+        "description": "Full + Momentum − GPS (optional: momentum vs weak spatial)",
+        "phase": "Momentum",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": true,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 78.32,
+        "accuracy_std": 0.0,
+        "precision": 76.46,
+        "precision_std": 0.0,
+        "recall": 83.05,
+        "recall_std": 0.0,
+        "f1_score": 79.62,
+        "f1_score_std": 0.0,
+        "total_samples": 81120,
+        "positive_samples": 41362,
+        "negative_samples": 39758,
+        "predicted_positive": 44927,
+        "predicted_negative": 36193,
+        "true_positive": 34353,
+        "true_negative": 29184,
+        "false_positive": 10574,
+        "false_negative": 7009
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 78.32,
+          "precision": 76.46,
+          "recall": 83.05,
+          "f1_score": 79.62,
+          "total_samples": 81120,
+          "positive_samples": 41362,
+          "negative_samples": 39758,
+          "predicted_positive": 44927,
+          "predicted_negative": 36193,
+          "true_positive": 34353,
+          "true_negative": 29184,
+          "false_positive": 10574,
+          "false_negative": 7009
+        }
+      }
+    }
+  },
+  "discrete_bert_v2_IAR.json": {
+    "0": {
+      "description": "Temporal Baseline (time only, no spatial, no Time2Vec)",
+      "phase": "Incremental",
+      "config": {
+        "description": "Temporal Baseline (time only, no spatial, no Time2Vec)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": false,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 52.52,
+        "accuracy_std": 0.0,
+        "precision": 58.78,
+        "precision_std": 0.0,
+        "recall": 45.34,
+        "recall_std": 0.0,
+        "f1_score": 51.19,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 37518,
+        "predicted_negative": 51038,
+        "true_positive": 22052,
+        "true_negative": 24455,
+        "false_positive": 15466,
+        "false_negative": 26583
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 52.52,
+          "precision": 58.78,
+          "recall": 45.34,
+          "f1_score": 51.19,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 37518,
+          "predicted_negative": 51038,
+          "true_positive": 22052,
+          "true_negative": 24455,
+          "false_positive": 15466,
+          "false_negative": 26583
+        }
+      }
+    },
+    "1": {
+      "description": "+ Distance (add distance to home)",
+      "phase": "Incremental",
+      "config": {
+        "description": "+ Distance (add distance to home)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 79.58,
+        "accuracy_std": 0.0,
+        "precision": 80.08,
+        "precision_std": 0.0,
+        "recall": 83.62,
+        "recall_std": 0.0,
+        "f1_score": 81.81,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 50785,
+        "predicted_negative": 37771,
+        "true_positive": 40667,
+        "true_negative": 29803,
+        "false_positive": 10118,
+        "false_negative": 7968
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 79.58,
+          "precision": 80.08,
+          "recall": 83.62,
+          "f1_score": 81.81,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 50785,
+          "predicted_negative": 37771,
+          "true_positive": 40667,
+          "true_negative": 29803,
+          "false_positive": 10118,
+          "false_negative": 7968
+        }
+      }
+    },
+    "2": {
+      "description": "+ GPS (add longitude/latitude)",
+      "phase": "Incremental",
+      "config": {
+        "description": "+ GPS (add longitude/latitude)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 80.96,
+        "accuracy_std": 0.0,
+        "precision": 81.58,
+        "precision_std": 0.0,
+        "recall": 84.39,
+        "recall_std": 0.0,
+        "f1_score": 82.96,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 50310,
+        "predicted_negative": 38246,
+        "true_positive": 41042,
+        "true_negative": 30653,
+        "false_positive": 9268,
+        "false_negative": 7593
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 80.96,
+          "precision": 81.58,
+          "recall": 84.39,
+          "f1_score": 82.96,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 50310,
+          "predicted_negative": 38246,
+          "true_positive": 41042,
+          "true_negative": 30653,
+          "false_positive": 9268,
+          "false_negative": 7593
+        }
+      }
+    },
+    "3": {
+      "description": "+ Time2Vec = Full Model (complete config)",
+      "phase": "Incremental",
+      "config": {
+        "description": "+ Time2Vec = Full Model (complete config)",
+        "phase": "Incremental",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 80.77,
+        "accuracy_std": 0.0,
+        "precision": 80.12,
+        "precision_std": 0.0,
+        "recall": 86.43,
+        "recall_std": 0.0,
+        "f1_score": 83.16,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 52469,
+        "predicted_negative": 36087,
+        "true_positive": 42037,
+        "true_negative": 29489,
+        "false_positive": 10432,
+        "false_negative": 6598
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 80.77,
+          "precision": 80.12,
+          "recall": 86.43,
+          "f1_score": 83.16,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 52469,
+          "predicted_negative": 36087,
+          "true_positive": 42037,
+          "true_negative": 29489,
+          "false_positive": 10432,
+          "false_negative": 6598
+        }
+      }
+    },
+    "4": {
+      "description": "Full − Spatial (temporal only, full pipeline)",
+      "phase": "GroupAblation",
+      "config": {
+        "description": "Full − Spatial (temporal only, full pipeline)",
+        "phase": "GroupAblation",
+        "ablation_from": 3,
+        "removed_feature": "spatial_group",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": false,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 53.51,
+        "accuracy_std": 0.0,
+        "precision": 59.47,
+        "precision_std": 0.0,
+        "recall": 48.2,
+        "recall_std": 0.0,
+        "f1_score": 53.24,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 39416,
+        "predicted_negative": 49140,
+        "true_positive": 23441,
+        "true_negative": 23946,
+        "false_positive": 15975,
+        "false_negative": 25194
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 53.51,
+          "precision": 59.47,
+          "recall": 48.2,
+          "f1_score": 53.24,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 39416,
+          "predicted_negative": 49140,
+          "true_positive": 23441,
+          "true_negative": 23946,
+          "false_positive": 15975,
+          "false_negative": 25194
+        }
+      }
+    },
+    "5": {
+      "description": "Full − Temporal (spatial only: distance + GPS)",
+      "phase": "GroupAblation",
+      "config": {
+        "description": "Full − Temporal (spatial only: distance + GPS)",
+        "phase": "GroupAblation",
+        "ablation_from": 3,
+        "removed_feature": "temporal_group",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": false,
+          "use_momentum": false,
+          "use_is_holiday": false,
+          "use_weak_day": false,
+          "use_timeslot": false
+        },
+        "model": {
+          "positional_encoding": null
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 78.92,
+        "accuracy_std": 0.0,
+        "precision": 80.85,
+        "precision_std": 0.0,
+        "recall": 80.74,
+        "recall_std": 0.0,
+        "f1_score": 80.79,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 48569,
+        "predicted_negative": 39987,
+        "true_positive": 39266,
+        "true_negative": 30618,
+        "false_positive": 9303,
+        "false_negative": 9369
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 78.92,
+          "precision": 80.85,
+          "recall": 80.74,
+          "f1_score": 80.79,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 48569,
+          "predicted_negative": 39987,
+          "true_positive": 39266,
+          "true_negative": 30618,
+          "false_positive": 9303,
+          "false_negative": 9369
+        }
+      }
+    },
+    "6": {
+      "description": "Full − Distance (ablation: remove distance only)",
+      "phase": "SingleAblation",
+      "config": {
+        "description": "Full − Distance (ablation: remove distance only)",
+        "phase": "SingleAblation",
+        "ablation_from": 3,
+        "removed_feature": "distance",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": false,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 78.9,
+        "accuracy_std": 0.0,
+        "precision": 81.46,
+        "precision_std": 0.0,
+        "recall": 79.71,
+        "recall_std": 0.0,
+        "f1_score": 80.58,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 47590,
+        "predicted_negative": 40966,
+        "true_positive": 38768,
+        "true_negative": 31099,
+        "false_positive": 8822,
+        "false_negative": 9867
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 78.9,
+          "precision": 81.46,
+          "recall": 79.71,
+          "f1_score": 80.58,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 47590,
+          "predicted_negative": 40966,
+          "true_positive": 38768,
+          "true_negative": 31099,
+          "false_positive": 8822,
+          "false_negative": 9867
+        }
+      }
+    },
+    "7": {
+      "description": "Full − GPS (ablation: remove lon/lat only)",
+      "phase": "SingleAblation",
+      "config": {
+        "description": "Full − GPS (ablation: remove lon/lat only)",
+        "phase": "SingleAblation",
+        "ablation_from": 3,
+        "removed_feature": "GPS",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": false,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 80.16,
+        "accuracy_std": 0.0,
+        "precision": 78.99,
+        "precision_std": 0.0,
+        "recall": 87.02,
+        "recall_std": 0.0,
+        "f1_score": 82.81,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 53579,
+        "predicted_negative": 34977,
+        "true_positive": 42321,
+        "true_negative": 28663,
+        "false_positive": 11258,
+        "false_negative": 6314
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 80.16,
+          "precision": 78.99,
+          "recall": 87.02,
+          "f1_score": 82.81,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 53579,
+          "predicted_negative": 34977,
+          "true_positive": 42321,
+          "true_negative": 28663,
+          "false_positive": 11258,
+          "false_negative": 6314
+        }
+      }
+    },
+    "8": {
+      "description": "Full + Momentum (PR trade-off: Recall↑ Precision↓)",
+      "phase": "Momentum",
+      "config": {
+        "description": "Full + Momentum (PR trade-off: Recall↑ Precision↓)",
+        "phase": "Momentum",
+        "features": {
+          "use_long": true,
+          "use_lat": true,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": true,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 81.08,
+        "accuracy_std": 0.0,
+        "precision": 83.19,
+        "precision_std": 0.0,
+        "recall": 82.13,
+        "recall_std": 0.0,
+        "f1_score": 82.66,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 48014,
+        "predicted_negative": 40542,
+        "true_positive": 39945,
+        "true_negative": 31852,
+        "false_positive": 8069,
+        "false_negative": 8690
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 81.08,
+          "precision": 83.19,
+          "recall": 82.13,
+          "f1_score": 82.66,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 48014,
+          "predicted_negative": 40542,
+          "true_positive": 39945,
+          "true_negative": 31852,
+          "false_positive": 8069,
+          "false_negative": 8690
+        }
+      }
+    },
+    "9": {
+      "description": "Full + Momentum − GPS (optional: momentum vs weak spatial)",
+      "phase": "Momentum",
+      "config": {
+        "description": "Full + Momentum − GPS (optional: momentum vs weak spatial)",
+        "phase": "Momentum",
+        "features": {
+          "use_long": false,
+          "use_lat": false,
+          "use_distance": true,
+          "use_minute": true,
+          "use_momentum": true,
+          "use_is_holiday": true,
+          "use_weak_day": true,
+          "use_timeslot": true
+        },
+        "batch_size": 32,
+        "sequence_size": [
+          16
+        ],
+        "stride_size": 1,
+        "epochs": 20,
+        "split": 20,
+        "hidden_dim": 64,
+        "transformer_linear_dim": 512,
+        "transformer_layer_count": 4
+      },
+      "metrics": {
+        "accuracy": 80.16,
+        "accuracy_std": 0.0,
+        "precision": 80.91,
+        "precision_std": 0.0,
+        "recall": 83.6,
+        "recall_std": 0.0,
+        "f1_score": 82.23,
+        "f1_score_std": 0.0,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 50249,
+        "predicted_negative": 38307,
+        "true_positive": 40658,
+        "true_negative": 30330,
+        "false_positive": 9591,
+        "false_negative": 7977
+      },
+      "metrics_by_seed": {
+        "2": {
+          "accuracy": 80.16,
+          "precision": 80.91,
+          "recall": 83.6,
+          "f1_score": 82.23,
+          "total_samples": 88556,
+          "positive_samples": 48635,
+          "negative_samples": 39921,
+          "predicted_positive": 50249,
+          "predicted_negative": 38307,
+          "true_positive": 40658,
+          "true_negative": 30330,
+          "false_positive": 9591,
+          "false_negative": 7977
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "DT Baseline vs Transformer (Exp 8) comparison",
+  "transformer_temporal": "/Users/qili/Downloads/ablation_thesis_batch32_horizon/ablation_new/results/exp8_horizon_comparison_20260214_061338.json",
+  "transformer_usersplit": "/Users/qili/Downloads/ablation_thesis_batch32_horizon/ablation_new/results/exp8_horizon_usersplit_20260214_123433.json",
+  "dt_temporal": "/Users/qili/Downloads/ablation_thesis_batch32_horizon/ablation_new/results/dt_baseline_horizon_20260217_105140.json",
+  "dt_usersplit": "/Users/qili/Downloads/ablation_thesis_batch32_horizon/ablation_new/results/dt_baseline_horizon_usersplit_20260217_120005.json",
+  "timestamp": "20260217_133627"
+}

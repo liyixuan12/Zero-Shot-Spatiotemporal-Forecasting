@@ -1,0 +1,39 @@
+{
+  "model_type": "transformer",
+  "window_size": 8,
+  "window_minutes": 120,
+  "num_future_slots": 4,
+  "prediction_minutes": [
+    15,
+    30,
+    45,
+    60
+  ],
+  "transformer_config": {
+    "hidden_dim": 32,
+    "heads": 4,
+    "layers": 4,
+    "ff_dim": 256,
+    "dropout": 0.1,
+    "positional_encoding": "time2vec"
+  },
+  "feature_dims": {
+    "traj_features": 4,
+    "additional_features": 10
+  },
+  "training_params": {
+    "epochs": 100,
+    "batch_size": 128,
+    "learning_rate": 0.0005,
+    "pos_weight": 2.0
+  },
+  "data_params": {
+    "train_split": 0.8,
+    "train_samples": 419864,
+    "val_samples": 99506
+  },
+  "model_params": {
+    "total_params": 206209,
+    "trainable_params": 206209
+  }
+}

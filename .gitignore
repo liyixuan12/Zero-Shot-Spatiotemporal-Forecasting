@@ -1,0 +1,71 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================
+# Virtual environments
+# ============================================================
+venv/
+env/
+.venv/
+deepSpatiotemp/
+.conda/
+
+# ============================================================
+# IDEs / OS
+# ============================================================
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Jupyter
+# ============================================================
+.ipynb_checkpoints/
+
+# ============================================================
+# Project-specific data (NEVER commit raw user data)
+# ============================================================
+code/data/local_data/storage/*.json
+code/data/local_data/storage/*.csv
+code/data/local_data/storage/*.parquet
+code/data/local_data/readable/
+
+# Keep folder structure & README placeholders
+!code/data/local_data/storage/README.md
+!code/data/local_data/storage/.gitkeep
+
+# ============================================================
+# Training artifacts (ignore by default; pretrained checkpoints
+# may be checked in selectively)
+# ============================================================
+code/training_results/Transformer_V2_regressive/lightning_logs/*
+code/training_results/ablation_transformer_wrapper/lightning_logs/*
+code/evaluations/*
+!code/evaluations/.gitignore
+!code/training_results/.gitignore
+
+# Lightning / TensorBoard
+lightning_logs/
+events.out.tfevents.*
+*.tfevents
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+logs/

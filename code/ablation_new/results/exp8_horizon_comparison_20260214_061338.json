@@ -1,0 +1,151 @@
+{
+  "experiment": "Exp 8: Full + Momentum",
+  "horizons": [
+    1,
+    3
+  ],
+  "seeds": [
+    2,
+    42,
+    123
+  ],
+  "batch_size": 32,
+  "epochs": 20,
+  "data_file": "discrete_bert_v2_IAR.json",
+  "H1": {
+    "aggregated": {
+      "accuracy": 81.22,
+      "accuracy_std": 0.47,
+      "precision": 81.83,
+      "precision_std": 0.97,
+      "recall": 84.63,
+      "recall_std": 1.97,
+      "f1_score": 83.19,
+      "f1_score_std": 0.61,
+      "total_samples": 88556,
+      "positive_samples": 48635,
+      "negative_samples": 39921,
+      "predicted_positive": 48014,
+      "predicted_negative": 40542,
+      "true_positive": 39945,
+      "true_negative": 31852,
+      "false_positive": 8069,
+      "false_negative": 8690
+    },
+    "by_seed": {
+      "2": {
+        "accuracy": 81.08,
+        "precision": 83.19,
+        "recall": 82.13,
+        "f1_score": 82.66,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 48014,
+        "predicted_negative": 40542,
+        "true_positive": 39945,
+        "true_negative": 31852,
+        "false_positive": 8069,
+        "false_negative": 8690
+      },
+      "42": {
+        "accuracy": 81.86,
+        "precision": 81.32,
+        "recall": 86.94,
+        "f1_score": 84.04,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 51991,
+        "predicted_negative": 36565,
+        "true_positive": 42281,
+        "true_negative": 30211,
+        "false_positive": 9710,
+        "false_negative": 6354
+      },
+      "123": {
+        "accuracy": 80.73,
+        "precision": 80.99,
+        "recall": 84.82,
+        "f1_score": 82.86,
+        "total_samples": 88556,
+        "positive_samples": 48635,
+        "negative_samples": 39921,
+        "predicted_positive": 50934,
+        "predicted_negative": 37622,
+        "true_positive": 41251,
+        "true_negative": 30238,
+        "false_positive": 9683,
+        "false_negative": 7384
+      }
+    }
+  },
+  "H3": {
+    "aggregated": {
+      "accuracy": 76.98,
+      "accuracy_std": 0.63,
+      "precision": 78.88,
+      "precision_std": 1.4,
+      "recall": 79.85,
+      "recall_std": 2.85,
+      "f1_score": 79.31,
+      "f1_score_std": 0.89,
+      "total_samples": 254124,
+      "positive_samples": 140568,
+      "negative_samples": 113556,
+      "predicted_positive": 135117,
+      "predicted_negative": 119007,
+      "true_positive": 109086,
+      "true_negative": 87525,
+      "false_positive": 26031,
+      "false_negative": 31482
+    },
+    "by_seed": {
+      "2": {
+        "accuracy": 77.37,
+        "precision": 80.73,
+        "recall": 77.6,
+        "f1_score": 79.14,
+        "total_samples": 254124,
+        "positive_samples": 140568,
+        "negative_samples": 113556,
+        "predicted_positive": 135117,
+        "predicted_negative": 119007,
+        "true_positive": 109086,
+        "true_negative": 87525,
+        "false_positive": 26031,
+        "false_negative": 31482
+      },
+      "42": {
+        "accuracy": 77.49,
+        "precision": 77.34,
+        "recall": 83.87,
+        "f1_score": 80.48,
+        "total_samples": 254124,
+        "positive_samples": 140568,
+        "negative_samples": 113556,
+        "predicted_positive": 152434,
+        "predicted_negative": 101690,
+        "true_positive": 117898,
+        "true_negative": 79020,
+        "false_positive": 34536,
+        "false_negative": 22670
+      },
+      "123": {
+        "accuracy": 76.09,
+        "precision": 78.57,
+        "recall": 78.07,
+        "f1_score": 78.32,
+        "total_samples": 254124,
+        "positive_samples": 140568,
+        "negative_samples": 113556,
+        "predicted_positive": 139674,
+        "predicted_negative": 114450,
+        "true_positive": 109744,
+        "true_negative": 83626,
+        "false_positive": 29930,
+        "false_negative": 30824
+      }
+    }
+  }
+}
